@@ -1,0 +1,225 @@
+.about {
+  background-color: var(--bg);
+  overflow: hidden;
+  padding-bottom: 80px;
+}
+
+/* Statistics Marquee */
+.about__marquee {
+  width: 100%;
+  overflow: hidden;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: #0d0600;
+  padding-block: 24px;
+  margin-bottom: 80px;
+}
+
+.about__marquee-track {
+  display: flex;
+  white-space: nowrap;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.about__marquee-item {
+  font-family: 'Anybody', sans-serif;
+  font-size: clamp(20px, 3.2vw, 38px);
+  font-weight: 800;
+  color: var(--pure-white);
+  letter-spacing: -0.02em;
+  padding-inline: 30px;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+}
+
+.about__marquee-star {
+  color: var(--primary-cta);
+  margin-left: 60px;
+}
+
+/* Main Content Grid */
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  margin-bottom: 100px;
+}
+
+@media (min-width: 992px) {
+  .about__grid {
+    grid-template-columns: 240px 1fr;
+    gap: 80px;
+  }
+}
+
+.about__label-col {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: fit-content;
+}
+
+@media (min-width: 992px) {
+  .about__label-col {
+    position: relative;
+    width: 100%;
+  }
+  
+  .about__label-line {
+    flex-grow: 1;
+    height: 1px;
+    background: var(--border);
+    margin-left: 20px;
+    width: 80px;
+  }
+}
+
+.about__label-star {
+  color: var(--primary-cta);
+  font-size: 16px;
+}
+
+.about__label-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--primary);
+}
+
+.about__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 36px;
+}
+
+.about__bio {
+  font-family: 'Anybody', sans-serif;
+  font-size: clamp(22px, 3.2vw, 42px);
+  line-height: 1.05;
+  font-weight: 800;
+  color: var(--pure-white);
+  letter-spacing: -0.03em;
+  margin: 0;
+  text-align: left;
+  max-width: 960px;
+}
+
+.about__bio-dimmed {
+  color: rgba(226, 191, 179, 0.22);
+}
+
+/* Button */
+.about__btn-start {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--primary-cta);
+  color: var(--pure-white);
+  font-family: 'Anybody', sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+  text-transform: uppercase;
+  padding: 14px 28px;
+  border-radius: 9999px;
+  box-shadow: 0 4px 20px rgba(221, 77, 6, 0.25);
+  transition: background 0.3s var(--ease-out), transform 0.3s var(--ease-out), box-shadow 0.3s;
+}
+
+.about__btn-start:hover {
+  background: var(--primary-hot);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(221, 77, 6, 0.4);
+}
+
+.about__btn-arrow {
+  font-size: 15px;
+  transition: transform 0.3s var(--ease-out);
+}
+
+.about__btn-start:hover .about__btn-arrow {
+  transform: translate(2px, -2px);
+}
+
+/* Brands Row */
+.about__brands {
+  border-top: 1px solid var(--border);
+  padding-top: 50px;
+  padding-bottom: 20px;
+}
+
+.about__brands-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  align-items: center;
+  justify-items: center;
+}
+
+@media (min-width: 768px) {
+  .about__brands-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.brand-logo {
+  opacity: 0.65;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.brand-logo:hover {
+  opacity: 0.95;
+  transform: translateY(-2px);
+}
+
+.brand-logo__rogue {
+  font-family: 'Anybody', sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--pure-white);
+  letter-spacing: -0.05em;
+}
+
+.brand-logo__cdpet {
+  font-family: 'Anybody', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--pure-white);
+  letter-spacing: -0.02em;
+}
+
+.brand-logo__zrpath {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--pure-white);
+  letter-spacing: 0.05em;
+}
+
+.brand-logo__nodoz {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--pure-white);
+  letter-spacing: -0.02em;
+}
+
+.brand-logo__earclear {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--pure-white);
+}
+
+.brand-logo__oster {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--pure-white);
+  letter-spacing: -0.02em;
+}

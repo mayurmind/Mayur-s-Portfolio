@@ -1,0 +1,307 @@
+.footer {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+  padding-top: 80px;
+  padding-bottom: 30px;
+}
+
+.footer__glow-orb {
+  position: absolute;
+  bottom: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  height: 520px;
+  background: radial-gradient(circle at bottom, rgba(221, 77, 6, 0.32) 0%, rgba(221, 77, 6, 0.06) 50%, transparent 80%);
+  filter: blur(55px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.footer__container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Grid Layout */
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+  margin-bottom: 60px;
+}
+
+@media (min-width: 992px) {
+  .footer__grid {
+    grid-template-columns: 2.2fr 1fr 1.3fr;
+    gap: 80px;
+  }
+}
+
+/* Left Column */
+.footer__left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.footer__headline {
+  font-family: 'Anybody', sans-serif;
+  font-size: clamp(26px, 3.2vw, 44px);
+  line-height: 1.05;
+  font-weight: 800;
+  color: var(--pure-white);
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.footer__slots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--pure-white);
+}
+
+.footer__bell {
+  font-size: 16px;
+}
+
+.footer__btn-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--primary-cta);
+  color: var(--pure-white);
+  font-family: 'Anybody', sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+  text-transform: uppercase;
+  padding: 14px 28px;
+  border-radius: 9999px;
+  box-shadow: 0 4px 16px rgba(221, 77, 6, 0.2);
+  transition: background 0.3s var(--ease-out), transform 0.3s var(--ease-out), box-shadow 0.3s;
+}
+
+.footer__btn-call:hover {
+  background: var(--primary-hot);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(221, 77, 6, 0.35);
+}
+
+.footer__btn-arrow {
+  font-size: 15px;
+  transition: transform 0.3s var(--ease-out);
+}
+
+.footer__btn-call:hover .footer__btn-arrow {
+  transform: translate(2px, -2px);
+}
+
+/* Quick Links & Contact Columns */
+.footer__column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.footer__title {
+  font-family: 'Anybody', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--pure-white);
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.footer__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer__link {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: var(--on-surface-var);
+  transition: color 0.3s, transform 0.3s;
+  width: fit-content;
+}
+
+.footer__link:hover {
+  color: var(--primary-cta);
+  transform: translateX(4px);
+}
+
+/* Contact List */
+.footer__contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer__contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--on-surface-var);
+  transition: color 0.3s;
+  width: fit-content;
+}
+
+.footer__contact-item:hover {
+  color: var(--primary-cta);
+}
+
+.footer__contact-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(221, 77, 6, 0.2);
+  background: rgba(29, 17, 3, 0.35);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+}
+
+.footer__contact-circle--at {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1;
+}
+
+.footer__svg-icon {
+  width: 17px;
+  height: 17px;
+}
+
+.footer__contact-item:hover .footer__contact-circle {
+  background: var(--primary-cta);
+  border-color: var(--primary-cta);
+  color: var(--pure-white);
+}
+
+.footer__contact-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 14.5px;
+  font-weight: 500;
+}
+
+/* Giant Watermark & Bottom layout */
+.footer__bottom-section {
+  margin-top: 40px;
+  border-top: 1px solid var(--border);
+  position: relative;
+  padding-top: 20px;
+}
+
+.footer__watermark {
+  font-family: 'Anybody', sans-serif;
+  font-size: 15.5vw;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+  line-height: 0.8;
+  text-align: center;
+  background: linear-gradient(to top, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.01) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  pointer-events: none;
+  user-select: none;
+  width: 100%;
+}
+
+.footer__bottom-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+  z-index: 2;
+  margin-top: -30px;
+}
+
+@media (min-width: 768px) {
+  .footer__bottom-row {
+    flex-direction: row;
+    margin-top: -45px;
+  }
+}
+
+/* Social links (Solid White Circles) */
+.footer__socials {
+  display: flex;
+  gap: 10px;
+}
+
+.footer__social-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--pure-white);
+  color: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Anybody', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  transition: transform 0.3s var(--ease-out), background 0.3s, color 0.3s;
+}
+
+.footer__social-circle:hover {
+  transform: translateY(-3px);
+  background: var(--primary-cta);
+  color: var(--pure-white);
+}
+
+.footer__copyright {
+  font-family: 'Inter', sans-serif;
+  font-size: 13.5px;
+  color: #8c827a;
+}
+
+/* Scroll back to top FAB button */
+.footer__fab-top {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--primary-cta);
+  color: var(--pure-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+  transition: transform 0.3s var(--ease-out), background 0.3s;
+}
+
+.footer__fab-top:hover {
+  transform: translateY(-3px) scale(1.05);
+  background: var(--primary-hot);
+}
+
+.footer__fab-top .icon {
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .footer__fab-top {
+    bottom: 16px;
+    right: 16px;
+  }
+}

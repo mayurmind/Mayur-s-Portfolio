@@ -1,0 +1,78 @@
+.sp-hero {
+  position: relative;
+  padding-top: 160px;
+  padding-bottom: var(--stack-lg);
+  overflow: hidden;
+}
+.sp-hero__shader {
+  position: absolute;
+  inset: 0;
+  opacity: 0.3;
+  pointer-events: none;
+}
+.sp-hero__inner { position: relative; z-index: 1; }
+.sp-hero__title { text-transform: uppercase; margin-bottom: 24px; max-width: 800px; }
+.sp-hero__sub { color: var(--on-surface-var); max-width: 600px; }
+
+/* Process */
+.sp-process__header { margin-bottom: var(--stack-md); }
+.sp-process__title { text-transform: uppercase; }
+
+.sp-process__steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.sp-process__step {
+  display: grid;
+  grid-template-columns: 80px 40px 1fr;
+  align-items: start;
+  gap: 24px;
+  padding-block: 32px;
+  border-bottom: 1px solid var(--border);
+}
+@media (min-width: 768px) {
+  .sp-process__step { grid-template-columns: 120px 60px 1fr; }
+}
+
+.sp-process__num {
+  color: var(--outline);
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1;
+  transition: color 0.3s;
+}
+.sp-process__step:hover .sp-process__num { color: var(--primary-cta); }
+
+.sp-process__step-connector {
+  width: 2px;
+  height: 100%;
+  min-height: 40px;
+  background: var(--border);
+  margin: 6px auto 0;
+  position: relative;
+}
+.sp-process__step:hover .sp-process__step-connector { background: var(--primary-cta); }
+
+.sp-process__step-content { padding-top: 4px; }
+.sp-process__step-title { margin-bottom: 10px; }
+.sp-process__step-desc { color: var(--on-surface-var); }
+
+/* CTA */
+.sp-cta {
+  background: var(--surface-el);
+  border-top: 1px solid var(--border);
+}
+.sp-cta__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+@media (min-width: 768px) {
+  .sp-cta__inner { flex-direction: row; align-items: center; justify-content: space-between; }
+}
+.sp-cta__title { text-transform: uppercase; }
+.sp-cta__actions { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
+.sp-cta__btn { white-space: nowrap; }
+.sp-cta__slots { display: flex; align-items: center; gap: 12px; padding-left: 32px; border-left: 1px solid var(--outline); }
